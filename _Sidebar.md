@@ -1,1 +1,1 @@
-Having questions? Feel free to [raise an issue](https://github.com/hofmannsven/project-docs/issues/new) :)
+Having questions? Feel free to [raise an issue](https://github.com/hofmannsven/cleverreach-interface/issues/new) :)
